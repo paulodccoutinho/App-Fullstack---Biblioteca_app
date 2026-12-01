@@ -1,5 +1,6 @@
 // URL da API. Defina EXPO_PUBLIC_API_URL no arquivo .env (veja o README).
-export const API_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000';
+export const API_URL =
+  process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000';
 
 export const STATUS = {
   quero_ler: { label: 'Quero ler', color: '#B45309', bg: '#FEF3C7' },
